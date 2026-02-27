@@ -1,0 +1,31 @@
+.movie-card {
+  display: flex;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin: 8px 0;
+  padding: 8px;
+  background: #fff;
+}
+
+.movie-poster {
+  width: 100px;
+  height: auto;
+  margin-right: 16px;
+  object-fit: cover;
+}
+
+.movie-info {
+  flex: 1;
+}
+
+.movie-title {
+  margin: 0 0 4px;
+}
+
+.movie-description {
+  margin: 4px 0;
+}
+
+.movie-rating {
+  font-weight: bold;
+}
